@@ -1,0 +1,122 @@
+[
+  {
+    "node_id": 0,
+    "trust_score": 0.718708059160049,
+    "ipfs_hash": "QmZXNyXjCk5r5gu7jzggcBUU5xTEu9WDf16ZpCFHaeA2tD",
+    "timestamp": "2026-03-16T08:44:21.730535Z"
+  },
+  {
+    "node_id": 1,
+    "trust_score": 0.5065970367018702,
+    "ipfs_hash": "QmZXNyXjCk5r5gu7jzggcBUU5xTEu9WDf16ZpCFHaeA2tD",
+    "timestamp": "2026-03-16T08:44:21.730535Z"
+  },
+  {
+    "node_id": 2,
+    "trust_score": 0.7726630867948959,
+    "ipfs_hash": "QmZXNyXjCk5r5gu7jzggcBUU5xTEu9WDf16ZpCFHaeA2tD",
+    "timestamp": "2026-03-16T08:44:21.730535Z"
+  },
+  {
+    "node_id": 3,
+    "trust_score": 0.6765046763076364,
+    "ipfs_hash": "QmZXNyXjCk5r5gu7jzggcBUU5xTEu9WDf16ZpCFHaeA2tD",
+    "timestamp": "2026-03-16T08:44:21.730535Z"
+  },
+  {
+    "node_id": 4,
+    "trust_score": 0.7214149181101543,
+    "ipfs_hash": "QmZXNyXjCk5r5gu7jzggcBUU5xTEu9WDf16ZpCFHaeA2tD",
+    "timestamp": "2026-03-16T08:44:21.730535Z"
+  },
+  {
+    "node_id": 0,
+    "trust_score": 0.7804606595283722,
+    "ipfs_hash": "QmZXNyXjCk5r5gu7jzggcBUU5xTEu9WDf16ZpCFHaeA2tD",
+    "timestamp": "2026-03-22T23:55:00.000000Z"
+  },
+  {
+    "node_id": 1,
+    "trust_score": 0.05913358079442089,
+    "ipfs_hash": "QmZXNyXjCk5r5gu7jzggcBUU5xTEu9WDf16ZpCFHaeA2tD",
+    "timestamp": "2026-03-22T23:55:00.000000Z"
+  },
+  {
+    "node_id": 2,
+    "trust_score": 0.8238774498255832,
+    "ipfs_hash": "QmZXNyXjCk5r5gu7jzggcBUU5xTEu9WDf16ZpCFHaeA2tD",
+    "timestamp": "2026-03-22T23:55:00.000000Z"
+  },
+  {
+    "node_id": 3,
+    "trust_score": 0.7165291149682184,
+    "ipfs_hash": "QmZXNyXjCk5r5gu7jzggcBUU5xTEu9WDf16ZpCFHaeA2tD",
+    "timestamp": "2026-03-22T23:55:00.000000Z"
+  },
+  {
+    "node_id": 4,
+    "trust_score": 0.6149180192639917,
+    "ipfs_hash": "QmZXNyXjCk5r5gu7jzggcBUU5xTEu9WDf16ZpCFHaeA2tD",
+    "timestamp": "2026-03-22T23:55:00.000000Z"
+  },
+  {
+    "node_id": 0,
+    "trust_score": 0.7804606595283722,
+    "ipfs_hash": "QmdUa22oBWyNUATNeTLgnuYdV2yAAQFYMmgucerRa76Hgq",
+    "timestamp": "2026-04-06T18:49:36.758500Z"
+  },
+  {
+    "node_id": 1,
+    "trust_score": 0.0591335807944208,
+    "ipfs_hash": "QmdUa22oBWyNUATNeTLgnuYdV2yAAQFYMmgucerRa76Hgq",
+    "timestamp": "2026-04-06T18:49:36.758500Z"
+  },
+  {
+    "node_id": 2,
+    "trust_score": 0.8238774498255832,
+    "ipfs_hash": "QmdUa22oBWyNUATNeTLgnuYdV2yAAQFYMmgucerRa76Hgq",
+    "timestamp": "2026-04-06T18:49:36.758500Z"
+  },
+  {
+    "node_id": 3,
+    "trust_score": 0.7165291149682184,
+    "ipfs_hash": "QmdUa22oBWyNUATNeTLgnuYdV2yAAQFYMmgucerRa76Hgq",
+    "timestamp": "2026-04-06T18:49:36.758500Z"
+  },
+  {
+    "node_id": 4,
+    "trust_score": 0.6149180192639917,
+    "ipfs_hash": "QmdUa22oBWyNUATNeTLgnuYdV2yAAQFYMmgucerRa76Hgq",
+    "timestamp": "2026-04-06T18:49:36.758500Z"
+  },
+  {
+    "node_id": 0,
+    "trust_score": 0.7804606595283722,
+    "ipfs_hash": "QmdUa22oBWyNUATNeTLgnuYdV2yAAQFYMmgucerRa76Hgq",
+    "timestamp": "2026-04-06T18:55:25.956243Z"
+  },
+  {
+    "node_id": 1,
+    "trust_score": 0.0591335807944208,
+    "ipfs_hash": "QmdUa22oBWyNUATNeTLgnuYdV2yAAQFYMmgucerRa76Hgq",
+    "timestamp": "2026-04-06T18:55:25.956243Z"
+  },
+  {
+    "node_id": 2,
+    "trust_score": 0.8238774498255832,
+    "ipfs_hash": "QmdUa22oBWyNUATNeTLgnuYdV2yAAQFYMmgucerRa76Hgq",
+    "timestamp": "2026-04-06T18:55:25.956243Z"
+  },
+  {
+    "node_id": 3,
+    "trust_score": 0.7165291149682184,
+    "ipfs_hash": "QmdUa22oBWyNUATNeTLgnuYdV2yAAQFYMmgucerRa76Hgq",
+    "timestamp": "2026-04-06T18:55:25.956243Z"
+  },
+  {
+    "node_id": 4,
+    "trust_score": 0.6149180192639917,
+    "ipfs_hash": "QmdUa22oBWyNUATNeTLgnuYdV2yAAQFYMmgucerRa76Hgq",
+    "timestamp": "2026-04-06T18:55:25.956243Z"
+  }
+]

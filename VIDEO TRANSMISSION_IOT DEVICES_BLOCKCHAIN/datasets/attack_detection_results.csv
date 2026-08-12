@@ -1,0 +1,6 @@
+NodeID,PacketsSent,PacketsReceived,Speed,packet_loss,malicious
+0,120,115,3.5,5,False
+1,130,90,9.8,40,True
+2,140,138,2.1,2,False
+3,150,140,5.5,10,False
+4,160,158,1.2,2,False

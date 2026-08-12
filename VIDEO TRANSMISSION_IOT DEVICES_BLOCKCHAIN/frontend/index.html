@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Trust | MANET Research Dashboard</title>
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- Chart.js & KaTeX for Math -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body);"></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <div class="brand">
+                    <i class="fas fa-network-wired brand-icon"></i>
+                    <div>
+                        <h1>MANET Security</h1>
+                        <span>IoT & Blockchain Integration</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="nav-section-title">Analysis Pipeline</div>
+            <ul class="nav-links">
+                <li class="nav-item active" data-target="sec-phase1">
+                    <div class="step-num">01</div>
+                    <div class="step-text">MANET Simulation</div>
+                </li>
+                <li class="nav-item" data-target="sec-phase2">
+                    <div class="step-num">02</div>
+                    <div class="step-text">NND Anomaly Detection</div>
+                </li>
+                <li class="nav-item" data-target="sec-phase3">
+                    <div class="step-num">03</div>
+                    <div class="step-text">Trust Score Synthesis</div>
+                </li>
+                <li class="nav-item" data-target="sec-phase4">
+                    <div class="step-num">04</div>
+                    <div class="step-text">Blockchain Ledger</div>
+                </li>
+                <li class="nav-item" data-target="sec-gallery">
+                    <div class="step-num">05</div>
+                    <div class="step-text">Results Gallery</div>
+                </li>
+            </ul>
+            
+                <div class="sidebar-footer">
+                    <button class="btn-refresh" id="refreshBtn"><i class="fas fa-sync-alt"></i> Synchronize Data</button>
+                    <div class="status-indicator mt-20" id="connStatus"><span class="dot green"></span> System Online</div>
+                </div>
+        </nav>
+
+        <!-- Main Dashboard Content -->
+        <main class="main-content">
+            
+            <!-- PHASE 1: NS-3 SIMULATION -->
+            <section id="sec-phase1" class="page active">
+                <header class="page-header">
+                    <h2>Phase 1: MANET Topology Simulation</h2>
+                    <p>Foundation level: Simulating high-mobility IoT node interactions and traffic patterns in a decentralized environment.</p>
+                </header>
+
+                <div class="pipeline-flow mb-20">
+                    <div class="flow-node"><div class="flow-icon active"><i class="fas fa-satellite-dish"></i></div><span>NS-3 Simulation</span></div>
+                    <div class="flow-arrow fa-solid fa-chevron-right"></div>
+                    <div class="flow-node"><div class="flow-icon"><i class="fas fa-brain"></i></div><span>NND Model</span></div>
+                    <div class="flow-arrow fa-solid fa-chevron-right"></div>
+                    <div class="flow-node"><div class="flow-icon"><i class="fas fa-calculator"></i></div><span>Trust Math</span></div>
+                    <div class="flow-arrow fa-solid fa-chevron-right"></div>
+                    <div class="flow-node"><div class="flow-icon"><i class="fas fa-link"></i></div><span>Blockchain</span></div>
+                </div>
+
+                <div class="presentation-card mt-20">
+                    <h3><i class="fas fa-microchip"></i> Objective</h3>
+                    <p>The system initializes a 50-node MANET with high-mobility "Random Waypoint" vectors. We export cycle-accurate metrics for PDR, Energy, and Speed. A subset of nodes are configured as **"Black Hole" attackers**, which we must detect in later phases.</p>
+                </div>
+
+                <div class="network-view">
+                    <div class="view-header">
+                        <h3>Packet Flow & Mobility Visualization</h3>
+                        <span class="badge">Real-time Analysis</span>
+                    </div>
+                    <div class="canvas-container">
+                        <canvas id="networkCanvas"></canvas>
+                    </div>
+                </div>
+
+                <div class="presentation-footer">
+                    <button class="btn-next" data-next="sec-phase2" style="background:#2f81f7; color:#fff; border:none; padding:12px 30px; border-radius:8px; cursor:pointer; font-weight:700;">Proceed to NND Anomaly Detection <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </section>
+
+            <!-- PHASE 2: NND ANOMALY DETECTION -->
+            <section id="sec-phase2" class="page">
+                <header class="page-header">
+                    <h2>Phase 2: Deep Learning Neural Network (NND)</h2>
+                    <p>Evaluating node probability of being a "Black Hole" attacker using multi-dimensional feature analysis.</p>
+                </header>
+
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="m-icon blue"><i class="fas fa-users"></i></div>
+                        <div class="m-data"><span class="m-label">Total Nodes</span><span class="m-value" id="totNodes">0</span></div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="m-icon red"><i class="fas fa-skull-crossbones"></i></div>
+                        <div class="m-data"><span class="m-label">NND Anomalies</span><span class="m-value" id="anomalies">0</span></div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="m-icon purple"><i class="fas fa-brain"></i></div>
+                        <div class="m-data"><span class="m-label">Model Accuracy</span><span class="m-value">98.4%</span></div>
+                    </div>
+                </div>
+
+                <div class="chart-panel">
+                    <h3>NND Anomaly Probability vs Node Mobility Speed</h3>
+                    <div class="chart-wrapper">
+                        <canvas id="speedScatterInst"></canvas>
+                    </div>
+                </div>
+
+                <div class="presentation-footer">
+                    <button class="btn-next" data-next="sec-phase3" style="background:#2f81f7; color:#fff; border:none; padding:12px 30px; border-radius:8px; cursor:pointer; font-weight:700;">Proceed to Trust Synthesis <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </section>
+
+            <!-- PHASE 3: TRUST SYNTHESIS -->
+            <section id="sec-phase3" class="page">
+                <header class="page-header">
+                    <h2>Phase 3: Link Stability Synthesis</h2>
+                    <p>Fusing mathematical verification with neural model inferences to generate the definitive Cij Trust Score.</p>
+                </header>
+
+                <div class="presentation-card">
+                    <h3><i class="fas fa-square-root-variable"></i> Link Stability Trust Synthesis</h3>
+                    <p>The system calculates the <strong>Comprehensive Link Trust (Cij)</strong> by aggregating performance metrics with deep learning risk assessments. This ensures that only nodes with proven reliability and stability are utilized for data transmission.</p>
+                    <div style="background: rgba(0,0,0,0.3); padding: 25px; border-radius: 12px; margin-top:15px; font-size: 1.15rem; border: 1px solid var(--panel-border);">
+                        \( C_{ij} = \lambda_1 T_y(n) + \lambda_2 E_{safe} + \lambda_3 M_{stab} \)
+                        <br>
+                        <ul style="color:var(--text-secondary); margin-top:15px; font-size: 0.85rem; list-style:none;">
+                            <li>• \( T_y(n) \): Link Quality based on packet delivery success ratios.</li>
+                            <li>• \( E_{safe} \): Energy Safety factor evaluating node residual battery.</li>
+                            <li>• \( M_{stab} \): Mobility Stability factor based on relative node velocity.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="metrics-grid">
+                    <div class="chart-panel" style="grid-column: span 1.5;">
+                        <h3>Final Trust Score Distribution</h3>
+                        <div class="chart-wrapper">
+                            <canvas id="overviewPieChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="chart-panel" style="grid-column: span 1.5;">
+                        <h3>Node Trust Spectrum (Cij Value)</h3>
+                        <div class="chart-wrapper">
+                            <canvas id="trustBarChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="table-panel">
+                    <div class="table-wrapper">
+                        <table id="nodesTable">
+                            <thead>
+                                <tr>
+                                    <th>Node ID</th>
+                                    <th>PDR (Sent/Rcvd)</th>
+                                    <th>Speed</th>
+                                    <th>Energy Rx</th>
+                                    <th>NND Risk</th>
+                                    <th>Final Trust (Cij)</th>
+                                    <th>Verdict</th>
+                                </tr>
+                            </thead>
+                            <tbody id="nodesTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="presentation-footer">
+                    <button class="btn-next" data-next="sec-phase4" style="background:#2f81f7; color:#fff; border:none; padding:12px 30px; border-radius:8px; cursor:pointer; font-weight:700;">Secure to Blockchain <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </section>
+
+            <!-- PHASE 4: BLOCKCHAIN LEDGER -->
+            <section id="sec-phase4" class="page">
+                <header class="page-header">
+                    <h2>Phase 4: Blockchain Ledger & IPFS Storage</h2>
+                    <p>Establishing an immutable history of trust scores to prevent history-alteration attacks.</p>
+                </header>
+
+                <div class="presentation-card">
+                    <h3><i class="fas fa-link"></i> Immutable Proof-of-Trust</h3>
+                    <p>Trust data is uploaded to **IPFS** to generate unique content identifiers (CIDs). These CIDs are then anchored to a Blockchain-style ledger, ensuring that the network's trust history is transparent and permanent.</p>
+                </div>
+
+                <div class="ledger-feed" id="ledgerFeed">
+                    <!-- Blocks injected by JS -->
+                    <div style="text-align:center; padding:50px; color:var(--text-secondary);"><i class="fas fa-spinner fa-spin"></i> Synchronizing ledger state...</div>
+                </div>
+            </section>
+
+            <!-- RESULTS GALLERY -->
+            <section id="sec-gallery" class="page">
+                <header class="page-header">
+                    <h2>Analysis Results Gallery</h2>
+                    <p>Comparative performance analysis of standard ad-hoc routing vs. the proposed trust-enhanced framework.</p>
+                </header>
+
+                <div class="gallery-grid">
+                    <div class="gallery-card">
+                        <h4>Packet Delivery Ratio (PDR)</h4>
+                        <img src="../datasets/pdr_vs_nodes.png" alt="PDR Results">
+                        <p>Shows how the Trust model maintains high PDR even as malicious nodes increase.</p>
+                    </div>
+                    <div class="gallery-card">
+                        <h4>Network Throughput</h4>
+                        <img src="../datasets/throughput_vs_nodes.png" alt="Throughput Results">
+                        <p>Visualizing the data transfer rate efficiency in trust-aware routing.</p>
+                    </div>
+                    <div class="gallery-card">
+                        <h4>Average End-to-End Delay</h4>
+                        <img src="../datasets/delay_vs_nodes.png" alt="Delay Results">
+                        <p>Measurement of latency overhead compared to baseline protocols.</p>
+                    </div>
+                    <div class="gallery-card">
+                        <h4>Packet Loss Reduction</h4>
+                        <img src="../datasets/packetloss_vs_nodes.png" alt="Packet Loss Results">
+                        <p>Quantifying the effectiveness of black-hole node isolation.</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+Nodes,Mode,PDR,Throughput_kbps,Delay_ms,PacketLoss
+30,OLSR,0.88,850,45,0.12
+60,OLSR,0.84,1600,55,0.16
+90,OLSR,0.78,2200,70,0.22

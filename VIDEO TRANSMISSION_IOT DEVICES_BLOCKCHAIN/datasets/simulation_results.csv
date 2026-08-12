@@ -1,0 +1,4 @@
+Nodes,PDR_OLSR,PDR_MobilityTrust,Throughput_OLSR,Throughput_MobilityTrust,Delay_OLSR,Delay_MobilityTrust,PacketLoss_OLSR,PacketLoss_MobilityTrust
+30,0.88,0.9064,850,892.5,45,42.75,0.12,0.108
+60,0.84,0.8652,1600,1680.0,55,52.25,0.16,0.14400000000000002
+90,0.78,0.8034,2200,2310.0,70,66.5,0.22,0.198

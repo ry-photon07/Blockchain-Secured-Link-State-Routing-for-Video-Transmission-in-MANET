@@ -1,0 +1,38 @@
+#include "ns3/core-module.h"
+#include "ns3/network-module.h"
+#include "ns3/mobility-module.h"
+#include "ns3/wifi-module.h"
+#include "ns3/internet-module.h"
+
+using namespace ns3;
+
+int main(int argc, char *argv[])
+{
+  NodeContainer nodes;
+  nodes.Create(2);
+
+  WifiHelper wifi;
+  wifi.SetStandard(WIFI_STANDARD_80211b);
+
+  YansWifiPhyHelper phy = YansWifiPhyHelper::Default();
+  YansWifiChannelHelper channel = YansWifiChannelHelper::Default();
+  phy.SetChannel(channel.Create());
+
+  WifiMacHelper mac;
+  mac.SetType("ns3::AdhocWifiMac");
+
+  NetDeviceContainer devices = wifi.Install(phy, mac, nodes);
+
+  MobilityHelper mobility;
+  mobility.SetMobilityModel("ns3::ConstantPositionMobilityModel");
+  mobility.Install(nodes);
+
+  InternetStackHelper stack;
+  stack.Install(nodes);
+
+  Simulator::Stop(Seconds(10));
+  Simulator::Run();
+  Simulator::Destroy();
+
+  return 0;
+}
